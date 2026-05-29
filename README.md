@@ -1,4 +1,4 @@
-# Technical Assignment - Web Scraping
+# Web Scraping
 
 This project scrapes country population and GDP data from Worldometer, adds continent information, and saves the combined results to a JSON file.
 
