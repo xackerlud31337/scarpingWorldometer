@@ -1,0 +1,1406 @@
+[
+    {
+        "country": "India",
+        "population": 1476625576,
+        "gdp": 4153191000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "China",
+        "population": 1412914089,
+        "gdp": 20851593000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "United States",
+        "population": 349035494,
+        "gdp": 32383920000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Indonesia",
+        "population": 287886782,
+        "gdp": 1539872000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Pakistan",
+        "population": 259299791,
+        "gdp": 407786000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Nigeria",
+        "population": 242431832,
+        "gdp": 377365000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Brazil",
+        "population": 213562666,
+        "gdp": 2635912000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Bangladesh",
+        "population": 177818044,
+        "gdp": 510705000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Russia",
+        "population": 143394458,
+        "gdp": 2656452000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Ethiopia",
+        "population": 138902185,
+        "gdp": 121527000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Mexico",
+        "population": 132997658,
+        "gdp": 2120855000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Japan",
+        "population": 122427731,
+        "gdp": 4379253000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Egypt",
+        "population": 120101175,
+        "gdp": 429645000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Philippines",
+        "population": 117724471,
+        "gdp": 512222000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "DR Congo",
+        "population": 116452162,
+        "gdp": 123406000000,
+        "continent": null
+    },
+    {
+        "country": "Vietnam",
+        "population": 102177431,
+        "gdp": 527266000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Iran",
+        "population": 93168497,
+        "gdp": 300293000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Turkey",
+        "population": 87926082,
+        "gdp": 1640223000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Germany",
+        "population": 83644258,
+        "gdp": 5452858000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Tanzania",
+        "population": 72563780,
+        "gdp": 94889000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Thailand",
+        "population": 71559614,
+        "gdp": 579996000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "United Kingdom",
+        "population": 69931528,
+        "gdp": 4264794000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "France",
+        "population": 66746401,
+        "gdp": 3596094000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "South Africa",
+        "population": 65453084,
+        "gdp": 479964000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Italy",
+        "population": 58926166,
+        "gdp": 2738164000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Kenya",
+        "population": 58636412,
+        "gdp": 147265000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Myanmar",
+        "population": 55184819,
+        "gdp": 83832000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Colombia",
+        "population": 53936226,
+        "gdp": 539530000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Sudan",
+        "population": 53282719,
+        "gdp": 44688000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Uganda",
+        "population": 52761469,
+        "gdp": 73370000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "South Korea",
+        "population": 51600388,
+        "gdp": 1931008000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Algeria",
+        "population": 48028334,
+        "gdp": 317173000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Iraq",
+        "population": 48007437,
+        "gdp": 264784000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Spain",
+        "population": 47850793,
+        "gdp": 2091222000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Argentina",
+        "population": 46003734,
+        "gdp": 688378000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Afghanistan",
+        "population": 45047069,
+        "gdp": 19662000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Yemen",
+        "population": 42961653,
+        "gdp": 7435000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Canada",
+        "population": 40467728,
+        "gdp": 2507340000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Angola",
+        "population": 40215179,
+        "gdp": 152354000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Ukraine",
+        "population": 39535849,
+        "gdp": 225337000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Morocco",
+        "population": 38762441,
+        "gdp": 194333000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Poland",
+        "population": 37843188,
+        "gdp": 1134248000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Uzbekistan",
+        "population": 37724223,
+        "gdp": 181502000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Mozambique",
+        "population": 36639851,
+        "gdp": 23275000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Malaysia",
+        "population": 36385115,
+        "gdp": 516428000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Ghana",
+        "population": 35697557,
+        "gdp": 118293000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Saudi Arabia",
+        "population": 35165787,
+        "gdp": 1388676000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Peru",
+        "population": 34922148,
+        "gdp": 380900000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Madagascar",
+        "population": 33522052,
+        "gdp": 21185000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "C\u00c3\u00b4te d'Ivoire",
+        "population": 33494346,
+        "gdp": 112115000000,
+        "continent": null
+    },
+    {
+        "country": "Cameroon",
+        "population": 30640817,
+        "gdp": 65135000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Nepal",
+        "population": 29629410,
+        "gdp": 45844000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Niger",
+        "population": 28814878,
+        "gdp": 24813000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Venezuela",
+        "population": 28633711,
+        "gdp": 111303000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Australia",
+        "population": 27227096,
+        "gdp": 2123963000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "North Korea",
+        "population": 26633691,
+        "gdp": 16446632290,
+        "continent": "Asia"
+    },
+    {
+        "country": "Syria",
+        "population": 26472497,
+        "gdp": 19993439950,
+        "continent": "Asia"
+    },
+    {
+        "country": "Mali",
+        "population": 25932275,
+        "gdp": 33847000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Burkina Faso",
+        "population": 24601700,
+        "gdp": 32513000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Sri Lanka",
+        "population": 23348315,
+        "gdp": 98964000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Taiwan",
+        "population": 23011292,
+        "gdp": 976719000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Malawi",
+        "population": 22785535,
+        "gdp": 18152000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Zambia",
+        "population": 22521915,
+        "gdp": 41243000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Chad",
+        "population": 21560380,
+        "gdp": 25628000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Kazakhstan",
+        "population": 21083626,
+        "gdp": 360456000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Somalia",
+        "population": 20305907,
+        "gdp": 14174000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Chile",
+        "population": 19945850,
+        "gdp": 407850000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Senegal",
+        "population": 19366548,
+        "gdp": 40469000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Guatemala",
+        "population": 18967978,
+        "gdp": 128886000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Romania",
+        "population": 18800605,
+        "gdp": 480834000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Netherlands",
+        "population": 18448775,
+        "gdp": 1449704000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Ecuador",
+        "population": 18444506,
+        "gdp": 138194000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Cambodia",
+        "population": 18051219,
+        "gdp": 52379000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Zimbabwe",
+        "population": 17273580,
+        "gdp": 56713000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Guinea",
+        "population": 15441993,
+        "gdp": 29930000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Benin",
+        "population": 15170419,
+        "gdp": 27786000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Rwanda",
+        "population": 14889693,
+        "gdp": 17336000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Burundi",
+        "population": 14729157,
+        "gdp": 8137000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Bolivia",
+        "population": 12749291,
+        "gdp": 80743000000,
+        "continent": "South America"
+    },
+    {
+        "country": "South Sudan",
+        "population": 12436037,
+        "gdp": 6069000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Tunisia",
+        "population": 12415138,
+        "gdp": 60745000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Haiti",
+        "population": 12037506,
+        "gdp": 39180000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Belgium",
+        "population": 11774642,
+        "gdp": 776730000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Dominican Republic",
+        "population": 11609500,
+        "gdp": 136148000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Jordan",
+        "population": 11589532,
+        "gdp": 64909000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "United Arab Emirates",
+        "population": 11574682,
+        "gdp": 621546000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Honduras",
+        "population": 11184760,
+        "gdp": 41505000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Tajikistan",
+        "population": 10978599,
+        "gdp": 20418000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Papua New Guinea",
+        "population": 10947848,
+        "gdp": 34403000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Cuba",
+        "population": 10892659,
+        "gdp": 201985998168,
+        "continent": "North America"
+    },
+    {
+        "country": "Sweden",
+        "population": 10701047,
+        "gdp": 760481000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Czech Republic (Czechia)",
+        "population": 10527781,
+        "gdp": 432597000000,
+        "continent": null
+    },
+    {
+        "country": "Azerbaijan",
+        "population": 10454855,
+        "gdp": 78372000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Portugal",
+        "population": 10395362,
+        "gdp": 380637000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Togo",
+        "population": 9930918,
+        "gdp": 13437000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Greece",
+        "population": 9897115,
+        "gdp": 307554000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Israel",
+        "population": 9647689,
+        "gdp": 719848000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Hungary",
+        "population": 9585818,
+        "gdp": 271122000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Austria",
+        "population": 9107266,
+        "gdp": 623719000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Switzerland",
+        "population": 9007798,
+        "gdp": 1146911000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Sierra Leone",
+        "population": 8996745,
+        "gdp": 8270000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Belarus",
+        "population": 8937018,
+        "gdp": 102042000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Laos",
+        "population": 7974017,
+        "gdp": 18959000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Turkmenistan",
+        "population": 7736632,
+        "gdp": 83065000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Libya",
+        "population": 7539851,
+        "gdp": 52453000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Kyrgyzstan",
+        "population": 7400465,
+        "gdp": 23606000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Hong Kong",
+        "population": 7378602,
+        "gdp": 450138000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Nicaragua",
+        "population": 7097329,
+        "gdp": 24227000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Paraguay",
+        "population": 7095279,
+        "gdp": 60542000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Bulgaria",
+        "population": 6667659,
+        "gdp": 148121000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Serbia",
+        "population": 6641964,
+        "gdp": 112025000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Congo",
+        "population": 6637785,
+        "gdp": 17028000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "El Salvador",
+        "population": 6391253,
+        "gdp": 39838000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Denmark",
+        "population": 6023520,
+        "gdp": 503772000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Singapore",
+        "population": 5905748,
+        "gdp": 659572000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Lebanon",
+        "population": 5897467,
+        "gdp": 34497000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Liberia",
+        "population": 5853949,
+        "gdp": 5642000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Central African Republic",
+        "population": 5698984,
+        "gdp": 3492000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "State of Palestine",
+        "population": 5692790,
+        "gdp": 13711000000,
+        "continent": null
+    },
+    {
+        "country": "Oman",
+        "population": 5671458,
+        "gdp": 117176000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Norway",
+        "population": 5652989,
+        "gdp": 599406000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Finland",
+        "population": 5621739,
+        "gdp": 337669000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Mauritania",
+        "population": 5461319,
+        "gdp": 14352000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Slovakia",
+        "population": 5451342,
+        "gdp": 168897000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Ireland",
+        "population": 5356950,
+        "gdp": 779381000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "New Zealand",
+        "population": 5287479,
+        "gdp": 278636000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Costa Rica",
+        "population": 5174789,
+        "gdp": 109931000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Kuwait",
+        "population": 5102773,
+        "gdp": 172920000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Panama",
+        "population": 4625718,
+        "gdp": 95024000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Croatia",
+        "population": 3822345,
+        "gdp": 116574000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Georgia",
+        "population": 3804642,
+        "gdp": 42716000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Eritrea",
+        "population": 3682669,
+        "gdp": 2275290216,
+        "continent": "Africa"
+    },
+    {
+        "country": "Mongolia",
+        "population": 3556798,
+        "gdp": 28450000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Uruguay",
+        "population": 3382537,
+        "gdp": 96092000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Puerto Rico",
+        "population": 3222688,
+        "gdp": 129012000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Qatar",
+        "population": 3173559,
+        "gdp": 217416000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Namibia",
+        "population": 3153246,
+        "gdp": 17314000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Bosnia and Herzegovina",
+        "population": 3114242,
+        "gdp": 36771000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Moldova",
+        "population": 2961253,
+        "gdp": 21889000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Armenia",
+        "population": 2930915,
+        "gdp": 31873000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Gambia",
+        "population": 2884079,
+        "gdp": 2792000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Jamaica",
+        "population": 2833403,
+        "gdp": 23028000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Lithuania",
+        "population": 2797338,
+        "gdp": 105907000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Albania",
+        "population": 2751025,
+        "gdp": 33333312000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Gabon",
+        "population": 2647399,
+        "gdp": 23363000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Botswana",
+        "population": 2603388,
+        "gdp": 21937000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Lesotho",
+        "population": 2389336,
+        "gdp": 2972000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Guinea-Bissau",
+        "population": 2297808,
+        "gdp": 2985000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Slovenia",
+        "population": 2114573,
+        "gdp": 86732000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Equatorial Guinea",
+        "population": 1984468,
+        "gdp": 13722000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Latvia",
+        "population": 1835935,
+        "gdp": 53686000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "North Macedonia",
+        "population": 1804063,
+        "gdp": 21605000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Bahrain",
+        "population": 1675572,
+        "gdp": 48849000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Trinidad and Tobago",
+        "population": 1513268,
+        "gdp": 26836000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Timor-Leste",
+        "population": 1436923,
+        "gdp": 2170000000,
+        "continent": null
+    },
+    {
+        "country": "Cyprus",
+        "population": 1382334,
+        "gdp": 45171000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Estonia",
+        "population": 1331062,
+        "gdp": 51634000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Eswatini",
+        "population": 1269859,
+        "gdp": 5792000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Mauritius",
+        "population": 1265059,
+        "gdp": 17119000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Djibouti",
+        "population": 1199459,
+        "gdp": 4725000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Fiji",
+        "population": 937282,
+        "gdp": 6352000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Comoros",
+        "population": 899010,
+        "gdp": 1814000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "R\u00c3\u00a9union",
+        "population": 886298,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Solomon Islands",
+        "population": 858288,
+        "gdp": 1836000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Guyana",
+        "population": 840890,
+        "gdp": 33961000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Bhutan",
+        "population": 802214,
+        "gdp": 3856000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Macao",
+        "population": 723188,
+        "gdp": 54228000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Luxembourg",
+        "population": 687448,
+        "gdp": 110417000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Suriname",
+        "population": 645256,
+        "gdp": 5908000000,
+        "continent": "South America"
+    },
+    {
+        "country": "Montenegro",
+        "population": 626233,
+        "gdp": 10227000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Western Sahara",
+        "population": 610813,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Malta",
+        "population": 549011,
+        "gdp": 30712000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Maldives",
+        "population": 531517,
+        "gdp": 8130000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Cabo Verde",
+        "population": 529630,
+        "gdp": 3448000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Brunei",
+        "population": 469775,
+        "gdp": 16863000000,
+        "continent": "Asia"
+    },
+    {
+        "country": "Belize",
+        "population": 428644,
+        "gdp": 3450000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Bahamas",
+        "population": 404628,
+        "gdp": 17042000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Iceland",
+        "population": 402329,
+        "gdp": 43800000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Guadeloupe",
+        "population": 372453,
+        "gdp": null,
+        "continent": "North America"
+    },
+    {
+        "country": "Mayotte",
+        "population": 347536,
+        "gdp": null,
+        "continent": "Africa"
+    },
+    {
+        "country": "Vanuatu",
+        "population": 342564,
+        "gdp": 1396000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Martinique",
+        "population": 337711,
+        "gdp": null,
+        "continent": "North America"
+    },
+    {
+        "country": "French Guiana",
+        "population": 318872,
+        "gdp": null,
+        "continent": "South America"
+    },
+    {
+        "country": "New Caledonia",
+        "population": 297892,
+        "gdp": 10139988153,
+        "continent": "Oceania"
+    },
+    {
+        "country": "French Polynesia",
+        "population": 283076,
+        "gdp": 6402221222,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Barbados",
+        "population": 282724,
+        "gdp": 8483000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Sao Tome & Principe",
+        "population": 244994,
+        "gdp": 1161000000,
+        "continent": null
+    },
+    {
+        "country": "Samoa",
+        "population": 220528,
+        "gdp": 1376000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Cura\u00c3\u00a7ao",
+        "population": 185440,
+        "gdp": 3281419347,
+        "continent": null
+    },
+    {
+        "country": "Saint Lucia",
+        "population": 180488,
+        "gdp": 2765000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Guam",
+        "population": 170185,
+        "gdp": 6910000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Kiribati",
+        "population": 138445,
+        "gdp": 401000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Seychelles",
+        "population": 134959,
+        "gdp": 2251000000,
+        "continent": "Africa"
+    },
+    {
+        "country": "Grenada",
+        "population": 117362,
+        "gdp": 1483000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Micronesia",
+        "population": 114183,
+        "gdp": 521000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Aruba",
+        "population": 108164,
+        "gdp": 4671000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Tonga",
+        "population": 103291,
+        "gdp": 716000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "St. Vincent & Grenadines",
+        "population": 99245,
+        "gdp": 1236000000,
+        "continent": null
+    },
+    {
+        "country": "Antigua and Barbuda",
+        "population": 94626,
+        "gdp": 2385000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Isle of Man",
+        "population": 84055,
+        "gdp": 7431257411,
+        "continent": "Europe"
+    },
+    {
+        "country": "Andorra",
+        "population": 83753,
+        "gdp": 4879000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "U.S. Virgin Islands",
+        "population": 83400,
+        "gdp": 4672000000,
+        "continent": null
+    },
+    {
+        "country": "Cayman Islands",
+        "population": 77196,
+        "gdp": 7139428558,
+        "continent": "North America"
+    },
+    {
+        "country": "Dominica",
+        "population": 65511,
+        "gdp": 791000000,
+        "continent": "North America"
+    },
+    {
+        "country": "Bermuda",
+        "population": 64459,
+        "gdp": 8980200000,
+        "continent": "North America"
+    },
+    {
+        "country": "Faeroe Islands",
+        "population": 56526,
+        "gdp": 3907323961,
+        "continent": null
+    },
+    {
+        "country": "Greenland",
+        "population": 55629,
+        "gdp": 3326544174,
+        "continent": "North America"
+    },
+    {
+        "country": "Turks and Caicos",
+        "population": 47148,
+        "gdp": 1745378000,
+        "continent": "North America"
+    },
+    {
+        "country": "Saint Kitts & Nevis",
+        "population": 46992,
+        "gdp": 1143000000,
+        "continent": null
+    },
+    {
+        "country": "American Samoa",
+        "population": 45319,
+        "gdp": 871000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Sint Maarten",
+        "population": 44447,
+        "gdp": 1735210228,
+        "continent": null
+    },
+    {
+        "country": "Northern Mariana Islands",
+        "population": 42914,
+        "gdp": 1096000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Gibraltar",
+        "population": 40867,
+        "gdp": null,
+        "continent": "Europe"
+    },
+    {
+        "country": "Liechtenstein",
+        "population": 40368,
+        "gdp": 9442000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "British Virgin Islands",
+        "population": 39936,
+        "gdp": 1505856107,
+        "continent": "North America"
+    },
+    {
+        "country": "Monaco",
+        "population": 38087,
+        "gdp": 9995350547,
+        "continent": "Europe"
+    },
+    {
+        "country": "Marshall Islands",
+        "population": 35075,
+        "gdp": 342000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "San Marino",
+        "population": 33605,
+        "gdp": 2417000000,
+        "continent": "Europe"
+    },
+    {
+        "country": "Caribbean Netherlands",
+        "population": 31913,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Saint Martin",
+        "population": 23898,
+        "gdp": 649206156,
+        "continent": "North America"
+    },
+    {
+        "country": "Palau",
+        "population": 17614,
+        "gdp": 377000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Anguilla",
+        "population": 14817,
+        "gdp": 415735284,
+        "continent": "North America"
+    },
+    {
+        "country": "Cook Islands",
+        "population": 12826,
+        "gdp": 366211548,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Nauru",
+        "population": 12101,
+        "gdp": 196000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Saint Barthelemy",
+        "population": 11550,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Wallis & Futuna",
+        "population": 11113,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Tuvalu",
+        "population": 9362,
+        "gdp": 65000000,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Saint Pierre & Miquelon",
+        "population": 5513,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Saint Helena",
+        "population": 5147,
+        "gdp": null,
+        "continent": null
+    },
+    {
+        "country": "Montserrat",
+        "population": 4328,
+        "gdp": 80429630,
+        "continent": "North America"
+    },
+    {
+        "country": "Falkland Islands",
+        "population": 3465,
+        "gdp": null,
+        "continent": "South America"
+    },
+    {
+        "country": "Tokelau",
+        "population": 2691,
+        "gdp": null,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Niue",
+        "population": 1822,
+        "gdp": null,
+        "continent": "Oceania"
+    },
+    {
+        "country": "Holy See",
+        "population": 506,
+        "gdp": null,
+        "continent": null
+    }
+]
